@@ -466,6 +466,13 @@ a {
   color: rgba(236, 244, 247, 0.8);
 }
 
+.timeline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
 .timeline {
   display: grid;
   gap: 18px;
@@ -489,8 +496,9 @@ a {
   font-size: 1.2rem;
 }
 
-.timeline-content p {
+.timeline-content ul {
   margin: 0;
+  padding-left: 1.3em;
   color: rgba(236, 244, 247, 0.8);
   line-height: 1.7;
 }
