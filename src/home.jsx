@@ -23,8 +23,9 @@ const navigation = [
 ];
 
 const experiences = [
+  ['date.avanade', 'QA Engineer | Avanade', 'experience.avanade'],
   ['date.gazin', 'QA Engineer | Gazin Tech', 'experience.gazin'],
-  ['date.finnet', 'QA Engineer | Gooroo Crédito / Finnet', 'experience.fintech'],
+  ['date.finnet', 'Quality Assurance | Gooroo Crédito / Finnet', 'experience.fintech'],
   ['date.sabium', 'QA Analyst | Sabium Sistemas', 'experience.sabium'],
   ['date.ncs', 'Test Analyst | NCS Intelligent Systems', 'experience.ncs'],
 ];
@@ -50,11 +51,14 @@ const skills = [
   ['PostgreSQL', 'https://www.postgresql.org/'],
   ['SQL Server', 'https://learn.microsoft.com/sql/sql-server/?view=sql-server-ver17'],
   ['Mongo DB', 'https://www.mongodb.com/'],
+  ['RabbitMQ', 'https://www.rabbitmq.com/'],
   ['AWS', 'https://aws.amazon.com/'],
   ['Datadog', 'https://www.datadoghq.com/'],
   ['Grafana', 'https://grafana.com/'],
+  ['Kibana', 'https://www.elastic.co/pt/kibana'],
   ['Jira', 'https://www.atlassian.com/software/jira'],
   ['Confluence', 'https://www.atlassian.com/software/confluence'],
+  ['Microsoft 365', 'https://www.microsoft.com/pt-br/microsoft-365'],
   ['Qase', 'https://qase.io/'],
   ['BDD', 'https://cucumber.io/docs/bdd/'],
   ['Scrum', 'https://scrumguides.org/'],
@@ -62,6 +66,7 @@ const skills = [
 
 function PortfolioHome() {
   const [language, setLanguage] = useState('pt');
+  const [experiencesExpanded, setExperiencesExpanded] = useState(false);
   const dictionary = translations[language];
 
   useEffect(() => {
@@ -174,13 +179,35 @@ function PortfolioHome() {
             <span className="eyebrow">{dictionary['section.experience']}</span>
             <h3>{dictionary['experience.title']}</h3>
           </div>
+          <div className="timeline-actions">
+            <button
+              className="secondary-btn"
+              type="button"
+              onClick={() => setExperiencesExpanded(true)}
+            >
+              {dictionary['experience.expandAll']}
+            </button>
+            <button
+              className="secondary-btn"
+              type="button"
+              onClick={() => setExperiencesExpanded(false)}
+            >
+              {dictionary['experience.collapseAll']}
+            </button>
+          </div>
           <div className="timeline">
             {experiences.map(([dateKey, title, descriptionKey]) => (
               <article className="timeline-item" key={dateKey}>
                 <div className="timeline-date">{dictionary[dateKey]}</div>
                 <div className="timeline-content">
                   <h4>{title}</h4>
-                  <p>{dictionary[descriptionKey]}</p>
+                  {descriptionKey && (
+                    <ul hidden={!experiencesExpanded}>
+                      {dictionary[descriptionKey].split('\n').map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </article>
             ))}

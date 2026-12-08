@@ -85,6 +85,23 @@ function checkTranslations(translations) {
     }
   });
 
+  const experienceKeys = read('src/home.jsx').matchAll(
+    /\['date\.[^']+',\s*'[^']+',\s*'(experience\.[^']+)'\]/g
+  );
+  for (const [, key] of experienceKeys) {
+    const portuguese = translations.pt[key].split('\n');
+    const english = translations.en[key].split('\n');
+    assert.ok(
+      portuguese.every((point) => point.trim()) && english.every((point) => point.trim()),
+      `${key} contains an empty experience point.`
+    );
+    assert.equal(
+      english.length,
+      portuguese.length,
+      `${key} has a different number of experience points in Portuguese and English.`
+    );
+  }
+
   assert.equal(
     translations.pt['testCases.title'],
     'Como eu escrevo meus casos de teste?',
