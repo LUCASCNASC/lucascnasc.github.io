@@ -51,6 +51,7 @@ const skills = [
   ['PostgreSQL', 'https://www.postgresql.org/'],
   ['SQL Server', 'https://learn.microsoft.com/sql/sql-server/?view=sql-server-ver17'],
   ['Mongo DB', 'https://www.mongodb.com/'],
+  ['Oracle', 'https://www.oracle.com/br/#multicloud'],
   ['RabbitMQ', 'https://www.rabbitmq.com/'],
   ['AWS', 'https://aws.amazon.com/'],
   ['Datadog', 'https://www.datadoghq.com/'],
