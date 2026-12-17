@@ -22,16 +22,10 @@ function read(relativePath) {
 }
 
 function loadTranslations() {
-  const source = read('script.js');
-  const end = source.indexOf('\nconst langButtons');
-  assert.notEqual(end, -1, 'Could not locate the end of the translations object.');
-
   const context = { window: {} };
-  vm.runInNewContext(
-    `${source.slice(0, end)}\nglobalThis.loadedTranslations = translations;`,
-    context
-  );
-  return context.loadedTranslations;
+  vm.runInNewContext(read('script.js'), context);
+  assert.ok(context.window.portfolioTranslations, 'Portfolio translations failed to load.');
+  return context.window.portfolioTranslations;
 }
 
 function loadDataFile(relativePath, globalName, key) {
