@@ -605,12 +605,6 @@ a {
   font-size: 0.9rem;
 }
 
-.test-case-card[hidden],
-.test-case-group[hidden],
-.test-case-no-results[hidden] {
-  display: none;
-}
-
 .test-case-group {
   margin-top: 20px;
   background: rgba(10, 20, 26, 0.55);
@@ -744,11 +738,6 @@ a {
   color: var(--muted);
   line-height: 1.6;
 }
-
-.test-case-status.error {
-  color: #ff9a9a;
-}
-
 
 .education-card {
   max-width: 520px;
