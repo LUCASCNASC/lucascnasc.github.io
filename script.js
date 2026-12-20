@@ -41,38 +41,44 @@ const translations = {
     'date.sabium': 'Jan 2024 - Fev 2025',
     'date.ncs': 'Dez 2021 - Dez 2023',
     'experience.avanade':
-      `Criei agentes de IA para automatizar tarefas do dia a dia, como entendimento de documentações, criação de casos de teste e execução de testes de caixa branca, além de estabelecer comunicação via MCP entre agentes e aplicações como Azure DevOps, Jira, Playwright e bancos de dados.
-Implementei suítes de automação de testes E2E com Playwright, TypeScript e GitHub Copilot, utilizando estrutura POM e configurando CI/CD com Azure DevOps.
-Utilizei agentes de IA e LLMs para otimizar processos de qualidade, economizando tempo para tarefas e tomadas de decisão mais complexas.
-Liderei e defini todos os processos de qualidade, desde a planning até a entrega para o usuário, atuando lado a lado com o time de negócios e participando ativamente das cerimônias ágeis.
-Assumi o papel de líder na definição das tarefas prontas para serem entregues ao cliente, garantindo que os entregáveis agregassem valor ao negócio.
-Monitorei logs em ambientes de desenvolvimento e homologação, acompanhando o ciclo de desenvolvimento com o Kibana.
-Exerci minha capacidade de liderança para facilitar a comunicação entre os membros da equipe, visando tornar o ciclo de desenvolvimento mais claro e fácil para todos.`,
+      `Desenvolvi agentes de IA para automatizar tarefas repetitivas, como análise de documentação, criação de casos de teste e execução de testes de caixa branca, estabelecendo integrações entre Azure DevOps, Jira, Playwright e bancos de dados por meio de MCP.
+Implementei suítes de automação E2E com Playwright, TypeScript e GitHub Copilot, utilizando o padrão Page Object Model (POM) e configurando pipelines de CI/CD no Azure DevOps.
+Acelerei o ciclo de qualidade integrando agentes de IA e LLMs ao fluxo de trabalho, reduzindo o tempo operacional da equipe e permitindo foco em decisões técnicas críticas.
+Estruturei e liderei todos os processos de qualidade, do planejamento à entrega final, colaborando diretamente com a área de negócios e participando ativamente das cerimônias ágeis.
+Defini e governei critérios de aceite (Definition of Done) com stakeholders, garantindo entregas com valor direto para o negócio e sem retrabalho.
+Monitorei anomalias e antecipei falhas em ambientes de desenvolvimento e homologação por meio do Kibana, aumentando a estabilidade das releases antes da implantação em produção.
+Atuei como ponto focal técnico entre negócios, QA e desenvolvimento, alinhando requisitos desde o refinamento (Shift-Left) e eliminando gargalos de comunicação.
+Centralizei decisões relacionadas à qualidade do produto, como foco dos testes, documentação de achados e aprovação dos ciclos, com suporte ao Jira e Microsoft 365.
+Participei do desenvolvimento de produtos de seguros, validando integrações de serviços de assistência entre um banco e um provedor global de gestão de assistência.`,
     'experience.gazin':
-      `Desenvolvi e mantive framework Playwright, integrando com GitLab CI em projeto de Seguros, com uso massivo de LLMs e agentes de IA, com GitHub Copilot e Claude Code.
-Fui o responsável por testes de integração com terceiros e testes de contrato via API Rest, com Postman e Swagger.
-Utilizei agents de IA para automatizar processos de QA, como geração de casos de teste, massa de teste, artefatos de teste, entre outros.
-Monitorei logs e métricas de qualidade com Datadog e Grafana.
-Fui um dos responsáveis na manutenção de sistemas legados, com foco em testes de regressão, validação de regras de negócio e análise de dados em PostgreSQL e SQL Server.
-Atuei efetivamente na implementação de novas features em um aplicativo mobile bancário.`,
+      `Arquitetei e mantive frameworks de automação E2E criados do zero com Playwright e TypeScript para web, além de Appium e Robot Framework para mobile, reduzindo significativamente o tempo de regressão manual.
+Elaborei estratégias de testes de API com Postman e Swagger para identificar gargalos de integração antecipadamente e executei consultas complexas no PostgreSQL e SQL Server para validar integridade dos dados e consistência do back-end.
+Potencializei o uso de LLMs, como GitHub Copilot e Claude Code, no fluxo de QA, acelerando a criação de scripts para automação de testes e monitoramento.
+Desenvolvi e evoluí continuamente agentes de IA para automatizar processos de qualidade, incluindo criação de casos de teste, entendimento de regras de negócio, execução de testes de caixa branca e testes de segurança.
+Integrei suítes automatizadas a pipelines de CI/CD com GitLab e Jenkins, provisionei ambientes isolados com Docker e monitorei a saúde e a performance das aplicações com Datadog e Grafana.
+Liderei a adoção de práticas de BDD para alinhar a execução técnica aos requisitos do produto e otimizei os ciclos de vida dos testes ágeis no Jira e Confluence, aprimorando a comunicação entre as equipes.
+Entreguei soluções de qualidade para sistemas de venda de seguros, aplicativo mobile bancário, plataformas de gestão de varejo e aplicativo mobile de pedidos de venda.`,
     'experience.fintech':
-      `Liderei testes de integração de APIs governamentais para sistemas de crédito.
-Desenvolvi e mantive framework de testes E2E com Cypress, TypeScript e JavaScript, utilizando LLMs (Gemini e Chat GPT) como um potencializador, integrando com Bitbucket.
-Automatizei testes de API com Postman, além de ter sido o responsável por validar regras de negócio, analisar logs e executar lambdas na AWS.
-Liderei homologações em produção pós daily e atuei constantemente direto com os usuários do sistema, visando entender suas dores.
-Atuei diretamente com PO e stakeholders para alinhar expectativas, garantir a qualidade das entregas, não apenas funcionalmente, mas também atentendo aspectos de usabilidade.`,
+      `Desenvolvi e mantive suítes de testes automatizados E2E e de API para aplicações financeiras web complexas com Cypress (JS/TS), Postman e Bruno, além de estruturar testes de performance e carga com k6 para garantir a estabilidade do sistema.
+Validei a integridade dos dados no PostgreSQL e em arquiteturas serverless com AWS Lambda, monitorando a saúde das aplicações, os deploys e a performance da infraestrutura por meio do Datadog e Argo CD.
+Otimizei a entrega contínua integrando execuções de testes automatizados aos pipelines do Azure DevOps e Bitbucket, reduzindo gargalos manuais e acelerando os ciclos de release.
+Apliquei LLMs, como Gemini e GitHub Copilot, para acelerar o desenvolvimento de scripts de teste, aprimorando os fluxos de trabalho e a produtividade geral.
+Gerenciei o ciclo de vida dos defeitos e a documentação de testes no Jira e Confluence, promovendo comunicação multifuncional dentro das equipes Scrum para alinhar entregas técnicas aos requisitos de negócio.
+Liderei a homologação de APIs do sistema governamental brasileiro DATAPREV para o cliente Gooroo Crédito, posicionando a empresa entre as cinco instituições financeiras mais rápidas a concluir esse processo.`,
     'experience.sabium':
-      `Desenvolvi e mantive a primeira framework de testes E2E com Cypress, TypeScript e JavaScript, da empresa, com auxílio de LLMs (Gemini e Chat GPT).
-Liderei o desenvolvimento na automação de smoke testes para APIs Rest via Postman.
-Criei documentações de teste, buscando dar visibilidade das entregas aos stakeholders.
-Criei e executei casos de teste para sistemas legados Fiscal/Contábil para varejistas.
-Atuei diretamente nos testes de aplicativos mobile para pedidos de venda, entregas e inventários, para varejistas.`,
+      `Projetei e implementei estratégias de automação de testes E2E e de API para sistemas ERP das áreas Fiscal e Contábil, além de aplicações web/mobile, utilizando Cypress, Playwright e TypeScript/JavaScript. Essa iniciativa reduziu em 50% o tempo de execução da suíte de regressão da principal aplicação web da empresa.
+Conduzi testes de integração de API com Postman e Swagger e realizei consultas complexas no PostgreSQL para validar dados financeiros, garantindo integridade do banco de dados e precisão do sistema.
+Provisionei ambientes de teste isolados em contêineres com Docker e integrei suítes automatizadas a pipelines de entrega contínua via GitHub Actions e GitLab, otimizando os processos de release.
+Incorporei LLMs, como ChatGPT, Gemini e GitHub Copilot, para acelerar o desenvolvimento de scripts de automação, otimizando os fluxos diários de trabalho e a eficiência geral dos testes.
+Gerenciei o ciclo de vida dos defeitos no Jira e mantive documentação detalhada de casos de teste e relatórios de execução, assegurando alinhamento com requisitos rigorosos de compliance e negócio.
+Validei manualmente aplicativos mobile Android para gestão de inventário e pedidos de venda, garantindo funcionalidade e compatibilidade das aplicações.`,
     'experience.ncs':
-      `Liderei QA em projetos de migração de ERP para web, atuando diretamente no levantamento de requisitos, regras de negócio e critérios de aceite.
-Implementei as primeiras suítes de automação de testes com Cypress + JavaScript e integração com GitHub Actions.
-Me responsabilizei pelos testes de usabilidade e acessibilidade de um novo aplicaivo para entregas de pedidos.
-Criei documentações interna e externa, tanto para stakeholders quanto para a equipe de suporte. além de realizar treinamentos para a equipe.
-Atuei na escrita e execução de casos de teste em sistemas legados para depósitos de materiais de construção.`,
+      `Desenvolvi e mantive suítes de testes automatizados E2E para aplicações web e mobile, além de ERPs especializados em varejo de materiais de construção, utilizando Cypress com JavaScript e TypeScript.
+Executei operações complexas no PostgreSQL, como consultas, inserções e atualizações, para validar regras de negócio e garantir integridade rigorosa dos dados e consistência do back-end em todo o ecossistema do ERP.
+Gerenciei o ciclo de vida dos defeitos de ponta a ponta e acompanhei tarefas por meio de Redmine e Movidesk, estruturando matrizes abrangentes de planejamento de testes e relatórios de execução.
+Conduzi testes de API e validei payloads no Postman, assegurando comunicação consistente entre os módulos do ERP e interfaces web/mobile externas.
+Elaborei cenários e casos de teste no Excel para execução manual, com detalhamento e documentação dos resultados.
+Liderei os testes de migração do sistema legado para web/mobile, garantindo o funcionamento correto e a usabilidade para o usuário final e recebendo feedback positivo dos clientes.`,
     'section.skills': 'Ferramentas',
     'skills.title': 'Principais ferramentas',
     'skills.aiAgents': 'Agentes de IA',
@@ -256,38 +262,44 @@ Atuei na escrita e execução de casos de teste em sistemas legados para depósi
     'date.sabium': 'Jan 2024 - Feb 2025',
     'date.ncs': 'Dec 2021 - Dec 2023',
     'experience.avanade':
-      `Created AI agents to automate everyday tasks, including understanding documentation, creating test cases, and executing white-box tests, and established communication via MCP between agents and applications such as Azure DevOps, Jira, Playwright, and databases.
-Implemented E2E test automation suites with Playwright, TypeScript, and GitHub Copilot, using a POM structure and configuring CI/CD with Azure DevOps.
-Used AI agents and LLMs to optimize quality processes, saving time for more complex tasks and decision-making.
-Led and defined all quality processes from planning through delivery to the user, working alongside the business team and actively participating in agile ceremonies.
-Took a leadership role in determining which tasks were ready for delivery to the client, ensuring that deliverables added business value.
-Monitored logs in development and acceptance environments, following the development cycle using Kibana.
-Used my leadership skills to facilitate communication among team members, making the development cycle clearer and easier for everyone.`,
+      `Developed AI agents to automate repetitive tasks, including documentation analysis, test case creation, and white-box test execution, establishing integrations between Azure DevOps, Jira, Playwright, and databases through MCP.
+Implemented E2E automation suites with Playwright, TypeScript, and GitHub Copilot using the Page Object Model (POM) pattern and configuring CI/CD pipelines in Azure DevOps.
+Accelerated the quality cycle by integrating AI agents and LLMs into the workflow, reducing team operational time and enabling focus on critical technical decisions.
+Structured and led all quality processes from planning through final delivery, collaborating directly with the business area and actively participating in agile ceremonies.
+Defined and governed acceptance criteria (Definition of Done) with stakeholders, ensuring direct business-value delivery without rework.
+Tracked anomalies and anticipated failures in development and staging environments through Kibana, increasing release stability before production deployment.
+Acted as a technical focal point between business, QA, and development, aligning requirements from refinement (Shift-Left) and eliminating communication bottlenecks.
+Centralized product-quality decisions, including test focus, findings documentation, and cycle sign-off, supported by Jira and Microsoft 365.
+Participated in insurance product development, validating assistance-service integrations between a bank and a global assistance management provider.`,
     'experience.gazin':
-      `Built and maintained a Playwright framework, integrating it with GitLab CI on an insurance project and making extensive use of LLMs and AI agents, including GitHub Copilot and Claude Code.
-I was responsible for third-party integration and contract testing via REST APIs using Postman and Swagger.
-I used AI agents to automate QA processes, such as generating test cases, test data, and test artifacts.
-I monitored logs and quality metrics with Datadog and Grafana.
-I also helped maintain legacy systems, focusing on regression testing, business-rule validation, and data analysis in PostgreSQL and SQL Server.
-In addition, I actively contributed to implementing new features in a mobile banking app.`,
+      `Architected and maintained E2E automation frameworks built from scratch using Playwright with TypeScript for web, as well as Appium and Robot Framework for mobile, significantly reducing manual regression time.
+Designed API testing strategies with Postman and Swagger to identify integration bottlenecks early and ran complex PostgreSQL and SQL Server queries to validate data integrity and back-end consistency.
+Leveraged LLMs, including GitHub Copilot and Claude Code, within the QA workflow to accelerate the creation of test automation and monitoring scripts.
+Developed and continuously evolved AI agents to automate quality processes, including test case creation, business-rule analysis, white-box testing, and security testing.
+Integrated automated suites into CI/CD pipelines using GitLab and Jenkins, provisioned isolated environments with Docker, and monitored application health and performance with Datadog and Grafana.
+Led the adoption of BDD practices to align technical execution with product requirements and optimized agile test lifecycles in Jira and Confluence to improve cross-team communication.
+Delivered quality solutions for insurance sales systems, a mobile banking application, retail management platforms, and a mobile sales-order application.`,
     'experience.fintech':
-      `Led integration testing of government APIs for credit systems.
-Developed and maintained an E2E testing framework with Cypress, TypeScript, and JavaScript, using LLMs (Gemini and ChatGPT) to enhance my work and integrating it with Bitbucket.
-Automated API tests with Postman and was responsible for validating business rules, analyzing logs, and running AWS Lambdas.
-Led production acceptance testing after daily releases and worked directly with system users to understand their pain points.
-Worked directly with the product owner and stakeholders to align expectations and ensure deliverables met both functional and usability requirements.`,
+      `Developed and maintained automated E2E and API test suites for complex financial web applications using Cypress (JS/TS), Postman, and Bruno, while designing performance and load tests with k6 to ensure system stability.
+Validated data integrity in PostgreSQL and serverless architectures using AWS Lambda, monitoring application health, deployments, and infrastructure performance through Datadog and Argo CD.
+Optimized continuous delivery by integrating automated test executions into Azure DevOps and Bitbucket pipelines, reducing manual bottlenecks and accelerating release cycles.
+Applied LLMs, including Gemini and GitHub Copilot, to accelerate test script development and improve daily workflows and overall productivity.
+Managed end-to-end defect lifecycles and test documentation in Jira and Confluence, fostering strong cross-functional communication within Scrum teams to align technical deliveries with business requirements.
+Led the homologation of Brazilian government DATAPREV APIs for Gooroo Crédito, positioning the company among the five financial institutions that completed the process fastest.`,
     'experience.sabium':
-      `Developed and maintained the company’s first E2E testing framework, using Cypress, TypeScript, and JavaScript, with the help of LLMs (Gemini and ChatGPT).
-Led the development of automated API smoke tests with Postman.
-Created test documentation to provide stakeholders with visibility into deliveries.
-Created and executed test cases for legacy tax and accounting systems used by retailers.
-Directly tested mobile applications for sales orders, deliveries, and inventory for retailers.`,
+      `Designed and implemented E2E and API test automation strategies for Fiscal and Accounting ERP systems and web/mobile applications using Cypress, Playwright, and TypeScript/JavaScript. This initiative reduced regression-suite execution time for the company’s main web application by 50%.
+Conducted API integration tests with Postman and Swagger and ran complex PostgreSQL queries to validate financial data, ensuring database integrity and system accuracy.
+Provisioned isolated test environments in Docker containers and integrated automated suites into continuous delivery pipelines through GitHub Actions and GitLab, optimizing release processes.
+Incorporated LLMs, including ChatGPT, Gemini, and GitHub Copilot, to accelerate automation script development and optimize daily workflows and testing efficiency.
+Managed the end-to-end defect lifecycle in Jira and maintained detailed test case documentation and execution reports, ensuring alignment with strict compliance and business requirements.
+Manually validated Android mobile applications for inventory management and sales orders, ensuring application functionality and compatibility.`,
     'experience.ncs':
-      `Led QA on ERP-to-web migration projects, directly contributing to requirements gathering, business rules, and acceptance criteria.
-Implemented the first test automation suites with Cypress and JavaScript, integrating them with GitHub Actions.
-Was responsible for usability and accessibility testing of a new order-delivery application.
-Created internal and external documentation for stakeholders and the support team, and provided training for the team.
-Wrote and executed test cases for legacy systems used by building-material warehouses.`,
+      `Developed and maintained E2E automated test suites for web and mobile applications and construction-retail ERPs using Cypress with JavaScript and TypeScript.
+Executed complex PostgreSQL operations, including queries and data insertions and updates, to validate business rules and ensure rigorous data integrity and back-end consistency across the ERP ecosystem.
+Managed the end-to-end defect lifecycle and tracked tasks through Redmine and Movidesk, structuring comprehensive test planning matrices and execution reports.
+Conducted API testing and validated payloads in Postman, ensuring consistent communication between ERP modules and external web/mobile interfaces.
+Created test scenarios and cases in Excel for manual execution, with detailed documentation of results.
+Led tests for the migration from a legacy system to web/mobile, ensuring correct functionality and usability for end users and receiving positive client feedback.`,
     'section.skills': 'Tools',
     'skills.title': 'Key tools',
     'skills.aiAgents': 'AI agents',
