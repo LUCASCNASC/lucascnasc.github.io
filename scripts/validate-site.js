@@ -22,6 +22,7 @@ function read(relativePath) {
 }
 
 function loadTranslations() {
+  // Run the browser-compatible translation file in isolation to read its global export.
   const context = { window: {} };
   vm.runInNewContext(read('script.js'), context);
   assert.ok(context.window.portfolioTranslations, 'Portfolio translations failed to load.');

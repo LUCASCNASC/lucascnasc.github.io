@@ -16,6 +16,7 @@ if (!translations || !testCases || !testCaseTranslations) {
 }
 
 function normalizeSearchText(value) {
+  // Decompose accented characters so a search matches with or without accents.
   return value
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
@@ -35,6 +36,7 @@ function getEndpointGroups(data) {
 }
 
 function getParentGroup(type, endpoint) {
+  // Nest related endpoints under one user-facing flow in the test-case list.
   if (type === 'api' && endpoint.includes('/usuarios')) {
     return ['testCases.usersGroup', 'test-case-users-group'];
   }
@@ -136,6 +138,7 @@ function TestCaseList({ type, language, dictionary }) {
         if (language === 'en' && !translation) {
           throw new Error(`Missing English translation for test case ${testCase.id}.`);
         }
+        // Keep source fields for filtering while using translated text for display.
         const displayCase = translation ? { ...testCase, ...translation } : testCase;
         const endpoint = testCase.endpoint || data.endpoint;
         const searchableText = [
@@ -163,6 +166,7 @@ function TestCaseList({ type, language, dictionary }) {
       (!selectedEndpoint || testCase.endpoint === selectedEndpoint) &&
       (!selectedPriority || testCase.priority === selectedPriority)
   );
+  // Rebuild endpoint groups from the filtered IDs without changing their source ordering.
   const visibleCaseIds = new Set(visibleCases.map((testCase) => testCase.id));
   const filteredGroups = Array.from(endpointGroups, ([endpoint, cases]) => [
     endpoint,
@@ -170,6 +174,7 @@ function TestCaseList({ type, language, dictionary }) {
       .filter((testCase) => visibleCaseIds.has(testCase.id))
       .map((testCase) => groups.find((item) => item.id === testCase.id).displayCase),
   ]);
+  // Some endpoint groups share a broader login, users, or registration flow.
   const parentGroups = new Map();
   const ungroupedGroups = [];
 
@@ -280,6 +285,7 @@ function TestCaseList({ type, language, dictionary }) {
           {dictionary['testCases.noResults']}
         </p>
       )}
+      {/* Active filters reveal groups containing matching cases. */}
       {Array.from(parentGroups, ([className, parent]) => (
         <details
           key={className}

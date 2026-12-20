@@ -565,6 +565,7 @@ a {
   margin-top: 8px;
 }
 
+/* Search, filter, and disclosure styles for the test-case page. */
 .test-case-filters {
   display: grid;
   grid-template-columns: minmax(220px, 2fr) minmax(180px, 1fr) minmax(140px, 0.8fr);
@@ -798,6 +799,7 @@ a {
   margin-bottom: 0;
 }
 
+/* Collapse the desktop layouts for tablet and smaller screens. */
 @media (max-width: 1024px) {
   .page-shell {
     width: min(100% - 32px, 1280px);

@@ -1,4 +1,5 @@
 window.testCaseTranslations = window.testCaseTranslations || {};
+// Translation keys must match the IDs in `api-test-cases.js`.
 window.testCaseTranslations.api = {
   'API-LOGIN-001': {
     title: 'Log in with valid credentials',

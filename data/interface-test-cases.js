@@ -2,6 +2,7 @@ window.testCases = window.testCases || {};
 window.testCases.interface = {
   service: 'ServeRest Frontend',
   endpoint: 'Login',
+  // Reference shape for new cases; only entries in `cases` are rendered.
   _template: {
     id: 'UI-001',
     title: 'Título curto e descritivo',

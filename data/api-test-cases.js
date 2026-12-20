@@ -2,6 +2,7 @@ window.testCases = window.testCases || {};
 window.testCases.api = {
   service: 'ServeRest API',
   endpoint: 'POST /login',
+  // Reference shape for new cases; only entries in `cases` are rendered.
   _template: {
     id: 'API-002',
     title: 'Título curto e descritivo',

@@ -1,4 +1,5 @@
 window.testCaseTranslations = window.testCaseTranslations || {};
+// Translation keys must match the IDs in `interface-test-cases.js`.
 window.testCaseTranslations.interface = {
   'UI-LOGIN-001': {
     title: 'Display the login form',

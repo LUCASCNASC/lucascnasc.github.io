@@ -1,3 +1,4 @@
+// Keep equivalent keys in both locales; React pages use these shared dictionaries.
 const translations = {
   pt: {
     'page.title': 'Lucas Camargo | QA Engineer',
@@ -431,4 +432,5 @@ Wrote and executed test cases for legacy systems used by building-material wareh
   }
 };
 
+// Expose translations to the React entry points that import this file.
 window.portfolioTranslations = translations;

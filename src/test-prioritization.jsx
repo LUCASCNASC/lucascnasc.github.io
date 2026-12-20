@@ -16,6 +16,8 @@ const priorityLevels = [
   ['priority-p3', 'testPrioritization.p3Title', 'testPrioritization.p3Body'],
 ];
 
+// Example tuples map priority label, badge class, title key, and body key.
+// The API and interface arrays are ordered by execution priority.
 const apiExamples = [
   ['P0', 'priority-tag-p0', 'testPrioritization.apiCase1Title', 'testPrioritization.apiCase1Body'],
   ['P0', 'priority-tag-p0', 'testPrioritization.apiCase2Title', 'testPrioritization.apiCase2Body'],

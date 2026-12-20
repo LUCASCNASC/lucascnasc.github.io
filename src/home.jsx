@@ -22,6 +22,7 @@ const navigation = [
   ['#contact', 'nav.contact'],
 ];
 
+// Entries map a date key, role title, and optional description key.
 const experiences = [
   ['date.avanade', 'QA Engineer | Avanade', 'experience.avanade'],
   ['date.gazin', 'QA Engineer | Gazin Tech', 'experience.gazin'],
